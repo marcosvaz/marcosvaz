@@ -4,7 +4,7 @@ Meu nome é Marcos Vaz, sou apaixonado por tecnologia e mesmo tendo um conhecime
 
 # Experiência
 
-É permitido dizer que já não lembro mais quando comecei? Comecei estudando a área através de livros e cursos enquanto o PHP ainda estava em meados da versão 5. Também já tive experiências com diversas linguagens como PHP, Java, Swift, Objective-C, Kotlin, 
+É permitido dizer que já não lembro mais quando comecei? Comecei estudando a área através de livros e cursos enquanto o PHP ainda estava em meados da versão 5. Também já tive experiências com diversas linguagens como Java, Swift, Objective-C, Kotlin, Rust, 
  com diversas arquiteturas e estruturas, e já até mesmo mudei de área (atuei como Analista de UX). Atualmente me especializo em desenvolvimento FrontEnd com React, experimentando bibliotecas e ferramentas que possam ajudar a construir o que for necessário.
 
  # Redes
