@@ -15,17 +15,6 @@ Gosto de explorar diferentes tecnologias, experimentar possibilidades e entender
 
 <br>
 
-### Experiência
-
-É permitido dizer que já não lembro mais exatamente quando comecei?
-
-Minha trajetória na tecnologia começou com livros, cursos e muita curiosidade, ainda na época em que o PHP estava em suas versões 5.x.
-Ao longo dos anos, tive contato com diferentes linguagens, tecnologias e paradigmas de desenvolvimento, incluindo PHP, Java, JavaScript, Swift, Objective-C, Kotlin e Rust, além de diferentes arquiteturas e estruturas de software.
-
-Minha experiência também passou por outras áreas, como UX, onde atuei como Analista de UX, ampliando minha perspectiva sobre experiência do usuário, design e desenvolvimento de produtos. Atualmente, concentro minha atuação no desenvolvimento Front-End, especialmente com React e Next.js, explorando ferramentas, bibliotecas e arquiteturas que permitam construir soluções eficientes, escaláveis e com boas experiências de uso.
-
-<br>
-
 ### Ferramentas
 
 <table>
